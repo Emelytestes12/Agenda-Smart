@@ -46,13 +46,13 @@ O diferencial do projeto é a **integração nativa com a Telegram Bot API**, pe
 Crie o arquivo `.env` dentro da pasta `SI-estabelecimento/Backend/.env` com a seguinte estrutura:
 
 ```env
-DATABASE_URL="postgresql://postgres.wcferojpsfwolwtzvsqm:9818Ee%402026TCC@aws-0-us-east-2.pooler.supabase.com:6543/postgres"
-DIRECT_URL="postgresql://postgres:9818Ee%402026TCC@db.wcferojpsfwolwtzvsqm.supabase.co:5432/postgres"
+DATABASE_URL="postgresql://usuario:senha@host:6543/postgres"
+DIRECT_URL="postgresql://usuario:senha@host:5432/postgres"
 
-TELEGRAM_BOT_TOKEN="9056085748:AAExcf6d6TkosXIXrn8o3FvtUe4qA86C2pg"
-TELEGRAM_CHAT_ID="7768296171"
+TELEGRAM_BOT_TOKEN="seu_token_do_bot_aqui"
+TELEGRAM_CHAT_ID="seu_chat_id_aqui"
 TELEGRAM_USE_POLLING="true"
-TELEGRAM_WEBHOOK_SECRET="segredotcc2026"
+TELEGRAM_WEBHOOK_SECRET="seu_segredo_webhook_aqui
 
 ```
 
